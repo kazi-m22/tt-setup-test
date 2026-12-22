@@ -9,11 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Adds ui_in and uio_in, result on uo_out.
 
 ## How to test
 
-Explain how to use your project
+Drive both inputs and read the sum on uo_out.
 
 ## External hardware
 
